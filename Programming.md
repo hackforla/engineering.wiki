@@ -6,7 +6,10 @@ The Engineering CoP meets every Thursday at 6:00pm PT except during planning wee
 11 May - Open Networking <br>
 18 May - Open Networking <br>
 25 May - Lightning Talks <br>
-31 May - Open Networking <br>
+
+**2023 June**
+1 June - Open Networking <br>
+8 June - PLANNING WEEK, NO MEETING <br>
 
 ### How to participate
 To get onto the calendar invites, send your email with your request to one of the Engineering CoP leads on Slack.
