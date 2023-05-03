@@ -1,7 +1,13 @@
+The Engineering CoP meets every Thursday at 6:00pm PT except during planning weeks, which happen the first week of each month.  We organize a variety of programs of speakers, mentoring sessions, and lightning talks.  Find out more below!
+
 ### Schedule
 
-**2023 May**
-11 May - 
-18 May - 
-25 May - Lightning Talks
-31 May - 
+**2023 May** <br>
+11 May -  <br>
+18 May -  <br>
+25 May - Lightning Talks <br>
+31 May -  <br>
+
+### How to participate
+To get onto the calendar invites, send your email with your request to one of the Engineering CoP leads on Slack.
+
