@@ -7,7 +7,7 @@ The Engineering CoP meets every Thursday at 6:00pm PT except during planning wee
 18 May - Open Networking <br>
 25 May - Speaker: Jordan Harband <br>
 
-**2023 June**
+**2023 June** <br>
 1 June - Lightning Talks <br>
 8 June - PLANNING WEEK, NO MEETING <br>
 
