@@ -3,7 +3,7 @@ The Engineering CoP meets every Thursday at 6:00pm PT except during planning wee
 <br>
 <br>
 
-### Schedule
+## Schedule
 
 **2023 May** <br>
 11 May - Open Networking <br>
@@ -17,6 +17,6 @@ The Engineering CoP meets every Thursday at 6:00pm PT except during planning wee
 <br>
 <br>
 
-### How to participate
+## How to participate
 To get onto the calendar invites, send your email with your request to one of the Engineering CoP leads on Slack.
 
