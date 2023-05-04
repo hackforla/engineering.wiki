@@ -7,7 +7,7 @@ The Engineering CoP meets every Thursday at 6:00pm PT except during planning wee
 
 **2023 May** <br>
 11 May - Open Networking <br>
-18 May - Open Networking <br>
+18 May - Mentor / Help Desk night <br>
 25 May - Speaker: Jordan Harband <br>
 
 **2023 June** <br>
