@@ -1,0 +1,41 @@
+## Engineering CoP Leads
+
+**aj price** <br>
+Slack: [@ajPrice](https://hackforla.slack.com/team/U02UZ5BK8UB) <br>
+GitHub: [@mxajprice](https://github.com/mxajPrice) <br>
+LinkedIn: https://www.linkedin.com/in/mxajprice/ <br>
+
+**Alejandro Gomez** <br>
+Slack: [@Alejandro Gomez](https://hackforla.slack.com/team/U04HFRQ5Y12) <br>
+GitHub: [@agosmou](https://github.com/agosmou) <br>
+LinkedIn: https://www.linkedin.com/in/alegomez14 <br>
+
+**Harrison Katz** <br>
+Slack: [@Harrison Katz](https://hackforla.slack.com/team/U04PFCPK6EP) <br>
+GitHub: [@hkatzdev](https://github.com/hkatzdev) <br>
+LinkedIn: https://www.linkedin.com/in/hkatzdev/ <br>
+
+**Micah Elm** <br>
+Slack: [@Micah Elm](https://hackforla.slack.com/team/U04N8H0V72R) <br>
+GitHub: [@MicahBear](https://github.com/MicahBear) <br>
+LinkedIn: https://www.linkedin.com/in/mbelm/ <br>
+
+<br>
+<br>
+
+## Engineering CoP Mentors
+
+**Adam Abundis** <br>
+Slack: [@Adam Abundis](https://hackforla.slack.com/team/UJML6CY49) <br>
+GitHub: [@abuna1985](https://github.com/abuna1985) <br>
+LinkedIn: https://linkedin.com/in/adam-abundis <br>
+
+**Judson Lester** <br>
+Slack: [@Judson](https://hackforla.slack.com/team/U9NFW84QK) <br>
+GitHub: [@nyarly](https://github.com/nyarly) <br>
+LinkedIn: https://www.linkedin.com/in/judsonlester/ <br>
+
+**Tony Delgado-Willis** <br>
+Slack: [@TonyDW](https://hackforla.slack.com/team/U05422GPUQ2) <br>
+GitHub: [@TonyDelgadoWillis](https://github.com/TonyDelgadoWillis) <br>
+LinkedIn: https://www.linkedin.com/in/tony-delgado-willis/ <br>
