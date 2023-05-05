@@ -39,3 +39,12 @@ LinkedIn: https://www.linkedin.com/in/judsonlester/ <br>
 Slack: [@TonyDW](https://hackforla.slack.com/team/U05422GPUQ2) <br>
 GitHub: [@TonyDelgadoWillis](https://github.com/TonyDelgadoWillis) <br>
 LinkedIn: https://www.linkedin.com/in/tony-delgado-willis/ <br>
+
+<br>
+<br>
+
+## Projects
+
+Check out what our engineers are up to on the [Hack for LA projects page](https://www.hackforla.org/projects/)!
+
+Looking for volunteer opportunities?  Check out our [Open Roles board](https://github.com/hackforla/engineering/projects/2).
