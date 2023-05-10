@@ -37,8 +37,8 @@ We would like to ideally have about one speaker a month.
 ## Resources
 
 <details>
-<summary>- Consent Form / Sending questions / Zoom info</summary>
-<br>
+<summary>Consent Form / Sending questions / Zoom info</summary>
+
 Email Communication Template Example
 For Consent, Confirmation, Sending questions that our members generated for speaker (1-2 weeks in advance based on speaker's feedback)
 
@@ -65,3 +65,12 @@ Questions:
 [Any questions from our members that have submitting on issue]
 
 </details>
+
+<details>
+<summary>Brief to send to Speaker</summary>
+
+ - 20-25 minutes for talk/presentation
+ - Questions from members will be taken after talk. All participants will be muted during talk (by HLFA Co-leads).
+ - If guest speaker would like to extend talk over 20-25 minutes, we can split the session into two parts across two separate weeks.
+ - After 7pm, the Zoom room may close to accommodate another meeting.
+</details
