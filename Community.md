@@ -30,6 +30,11 @@ Slack: [@Adam Abundis](https://hackforla.slack.com/team/UJML6CY49) <br>
 GitHub: [@abuna1985](https://github.com/abuna1985) <br>
 LinkedIn: https://linkedin.com/in/adam-abundis <br>
 
+**Chelsey Beck** <br>
+Slack: [@Chelsey Beck](https://hackforla.slack.com/team/U01J93AQKSS) <br>
+GitHub: [@chelseybeck](https://github.com/chelseybeck) <br>
+LinkedIn: https://www.linkedin.com/in/chelsey-beck/ <br>
+
 **Judson Lester** <br>
 Slack: [@Judson](https://hackforla.slack.com/team/U9NFW84QK) <br>
 GitHub: [@nyarly](https://github.com/nyarly) <br>
