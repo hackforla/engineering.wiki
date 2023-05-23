@@ -73,4 +73,41 @@ Questions:
  - Questions from members will be taken after talk. All participants will be muted during talk (by HLFA Co-leads).
  - If guest speaker would like to extend talk over 20-25 minutes, we can split the session into two parts across two separate weeks.
  - After 7pm, the Zoom room may close to accommodate another meeting.
-</details
+</details>
+
+
+## Past Speakers
+### Invited Speakers
+
+***
+- Jordan Harband
+- Employer: OpenSSF (current), Coinbase (former), AirBnB (former), Twitter (former)
+- Organizations: TC39 delegate, Voting Member at OpenJS-Foundation Cross Project Council.
+- Date: 2023-05-25
+- Topic: T39, OSS, JS
+- [Recording]()
+- [Transcript]()
+- [Resources]()
+- [LinkedIn](https://www.linkedin.com/in/ljharb/) | [GitHub](https://github.com/ljharb) | [Twitter](https://twitter.com/ljharb)
+
+
+***
+
+- Sukrutha Bhadouria
+- Employer: Salesforce (current),  Citrix (former)
+- Organizations: CTO & Co-Founder of [Girl Geek X](https://girlgeek.io/)
+- Date: 2023-06-15
+- Topic: TBD
+- [Recording]()
+- [Transcript]()
+- [Resources]()
+- [LinkedIn](https://www.linkedin.com/in/sukruthasays/)
+
+***
+
+### Hack for LA Alumni
+
+***
+
+- COMING SOON
+***
