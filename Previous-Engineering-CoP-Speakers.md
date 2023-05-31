@@ -17,6 +17,6 @@ He specializes in Open Source Software, JavaScript, node.js, CSS, HTML, Ruby on 
 Consider asking him about JavaScript, standards, frontend web development, full stack (frontend + backend + db) architecture design, and overall object oriented code optimization.
 
 Contact Jordan! <br>
-[Github](https://github.com/ljharb) <br>
+[<img src="https://user-images.githubusercontent.com/107153148/175784204-a8670631-aa79-4465-8a69-56e6862ab565.png" width=20px>](https://github.com/ljharb) <br>
 [LinkedIn](https://www.linkedin.com/in/ljharb) <br>
-[Twitter](https://twitter.com/ljharb)
+[](https://twitter.com/ljharb)
