@@ -5,11 +5,6 @@ The Engineering Community of Practice (CoP) meets every Thursday at 6:00pm PT ex
 
 ## Schedule
 
-**2023 May** <br>
-11 May - Open Networking <br>
-18 May - Mentor Night <br>
-25 May - Speaker: Jordan Harband <br>
-
 **2023 June** <br>
 1 June - Lightning Talks <br>
 8 June - PLANNING WEEK, NO MEETING <br>
@@ -30,6 +25,8 @@ To get onto the calendar invites, send your email with your request to one of th
 
 ### Speaker Series
 Once a month we ask an established software engineer to come share what projects they are working on, their experiences in the field, and what lessons they have learned.
+
+Find recordings of previous talks [here](https://github.com/hackforla/engineering/wiki/Previous-Engineering-CoP-Speakers).
 
 _Are you an established engineering professional who would like to give a 30 minute presentation on your experiences and best practices?  Send a Slack message to [Alejandro Gomez](https://hackforla.slack.com/team/U04HFRQ5Y12) or email the Engineering CoP leads at engineering@hackforla.org._
 <br>
