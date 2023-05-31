@@ -19,4 +19,4 @@ Consider asking him about JavaScript, standards, frontend web development, full 
 Contact Jordan! <br>
 [<img src="https://user-images.githubusercontent.com/107153148/175784204-a8670631-aa79-4465-8a69-56e6862ab565.png" width=20px>](https://github.com/ljharb) <br>
 [LinkedIn](https://www.linkedin.com/in/ljharb) <br>
-[](https://twitter.com/ljharb)
+[Twitter](https://twitter.com/ljharb)
