@@ -8,7 +8,7 @@
 Sukrutha shared her experience as an engineering leader and gender diversity advocate and provided tips to those new in the industry.
 Some words that describe Sukrutha:
 * Director of Engineering at Salesforce
-* CTO and Founder of Girl Geek
+* CTO and Founder of Girl Geek X
 * San Francisco Business Times 40 Under 40.
 * Gender Diversity Advocate
 * Engineering Leader
@@ -20,7 +20,7 @@ Sukrutha Bhadouria is a visionary technology leader with an unwavering passion f
 
 Contact Sukrutha! <br>
 [LinkedIn](https://www.linkedin.com/in/sukruthasays/) <br>
-[Girl Geek](https://girlgeek.io/about/) <br>
+[Girl Geek X](https://girlgeek.io/about/) <br>
 [Twitter](https://twitter.com/sukruthasays)
 ***
 ## 25 May 2023
