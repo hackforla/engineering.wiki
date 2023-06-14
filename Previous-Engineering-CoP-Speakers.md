@@ -1,3 +1,28 @@
+## 15 June 2023
+### Sukrutha Bhadouria <br>
+**Director of Engineering at Salesforce | CTO/Co-Founder of Girl Geek** <br>\
+**[Find recording of talk here.]()** <br>
+ 
+![image](https://github.com/hackforla/engineering/assets/73868258/7cf7b6a8-2b6e-4f83-8e12-fb57dd6e4212)
+<br>
+Sukrutha shared her experience as an engineering leader and gender diversity advocate and provided tips to those new in the industry.
+Some words that describe Sukrutha:
+* Director of Engineering at Salesforce
+* CTO and Founder of Girl Geek
+* San Francisco Business Times 40 Under 40.
+* Gender Diversity Advocate
+* Engineering Leader
+* Engineering Scholar
+* Mentor
+* Mother <br>
+
+Sukrutha Bhadouria is a visionary technology leader with an unwavering passion for technology that shines through her noteworthy contributions to the industry. With publications and patents to her name, she showcases her expertise and fosters an innovative mindset. Her dedication to technology and sincere commitment to empowering underrepresented groups continue to profoundly impact the tech industry and the broader community.
+
+Contact Sukrutha! <br>
+[LinkedIn](https://www.linkedin.com/in/sukruthasays/) <br>
+[Girl Geek](https://girlgeek.io/about/) <br>
+[Twitter](https://twitter.com/sukruthasays)
+***
 ## 25 May 2023
 ### Jordan Harband <br>
 **Open Source Maintainer** <br>\
