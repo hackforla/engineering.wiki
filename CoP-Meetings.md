@@ -8,7 +8,7 @@ The Engineering Community of Practice (CoP) meets every Thursday at 6:00pm PT ex
 **2023 June** <br>
 1 June - Lightning Talks <br>
 8 June - PLANNING WEEK, NO MEETING <br>
-15 June - Speaker: Sukrutha Ghadouria <br>
+15 June - Speaker: Sukrutha Bhadouria <br>
 22 June - Mentor Night <br>
 29 June - Open Networking <br>
 
