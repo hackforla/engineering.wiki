@@ -1,7 +1,7 @@
 ## 15 June 2023
 ### Sukrutha Bhadouria <br>
 **Director of Engineering at Salesforce | CTO/Co-Founder of Girl Geek** <br>\
-**[Find recording of talk here.]()** <br>
+**[Find recording of talk here.](https://drive.google.com/file/d/17CK40vhJsYNRUwpcLGCORsSI8dYEb0Sy/view?usp=sharing)** <br>
  
 ![image](https://github.com/hackforla/engineering/assets/73868258/7cf7b6a8-2b6e-4f83-8e12-fb57dd6e4212)
 <br>
