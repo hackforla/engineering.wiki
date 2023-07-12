@@ -8,7 +8,7 @@ To join this community, you need to [join Hack for LA](https://www.hackforla.org
 
 Before the pandemic, this organization was based in Los Angeles.  We stayed connected on-line through the pandemic and our contributors grew from LA locals to spanning across the globe.  We continue to meet virtually but once in a while someone will put a time and location out on Slack to meet up for happy hour.
 
-On average, most members volunteer on projects for about six months.  Though we encourage our members to volunteer, it is not a requirement that you be actively contributing to a HfLA to participate in this community.  The majority volunteer because they want to develop their professional skills.
+On average, most members volunteer on projects for about six months.  Though we encourage our members to volunteer, it is not a requirement that you be actively contributing to a HfLA project to participate in this community.  The majority volunteer because they want to develop their professional skills.
 
 <br><br>
 ## Mission Statement
