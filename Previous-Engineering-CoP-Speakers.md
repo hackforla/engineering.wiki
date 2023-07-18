@@ -1,3 +1,21 @@
+## 20 July 2023
+### Judson Lester <br>
+**DevOps Manager at Y Meadows Inc | Co-Owner of Logical Reality Design** <br>\
+**[Find recording of talk here.]()** <br>
+ 
+![image](https://github.com/hackforla/engineering/assets/73868258/812317e3-291b-4936-9e0d-15c55b96dea2)
+<br>
+Judson shared his experience as an engineering leader. Some words that describe Judson:
+* A few words to describe him:
+* DevOps Manager at Y Meadows Inc
+* Former Senior SWE at OpenTable
+* Co-owner: Logical Reality Design - a web application consultancy
+
+
+Contact Judson! <br>
+[LinkedIn](https://www.linkedin.com/in/judsonlester/) <br>
+
+***
 ## 15 June 2023
 ### Sukrutha Bhadouria <br>
 **Director of Engineering at Salesforce | CTO/Co-Founder of Girl Geek** <br>\
