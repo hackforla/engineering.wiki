@@ -2,11 +2,11 @@
 This article describes how to autogenerate seed data when the data is entered into an existing database.
 
 # Setup
-These are general steps.  Your application may have more specific steps.  The steps presume you have set up the development environment for the app, including a script that configures the database.
+These are general steps.  Your application may have more specific steps.  The steps presume you have set up the development environment for the app.
 
 - Setup (activate) python env
 - Identify directory for saving JSON files.  If none created, use `core/initial_data` if you want to be consistent with people depot.
-- If applicable, run script from terminal to set up dev environment settings that at a minimum sets DJANGO_SETTINGS_MODULE.  DJANGO_SETTINGS_MODULE tells Django where your settings file is located. For instance, if the path to the settings file is setup/dev_settings.py, then DJANGO_SETTINGS_MODULE should be setup/dev_settings.  Here is an example of a script:
+- If applicable, run script from terminal to set up dev environment settings that at a minimum sets DJANGO_SETTINGS_MODULE.  It may already be incorporated into your scripts.  Here is an example of a script:
 ```
 #!/bin/bash
 (return 0 2>/dev/null) && sourced="true" || sourced="false"
@@ -14,7 +14,14 @@ if [ "$sourced" != "true" ]; then
     echo "Error, script not sourced.  Please run 'source ./set-dev-settings.sh'"
     exit 1
 fi
-export DJANGO_SETTINGS_MODULE=setup.dev_settings
+export DJANGO_SETTINGS_MODULE=DjangoRestApisPostgreSQL.dev_settings
+#!/bin/bash
+(return 0 2>/dev/null) && sourced="true" || sourced="false"
+if [ "$sourced" != "true" ]; then
+    echo "Error, script not sourced.  Please run 'source ./set-dev-settings.sh'"
+    exit 1
+fi
+export DJANGO_SETTINGS_MODULE=DjangoRestApisPostgreSQL.dev_settings
 ```
 
 # Create JSON file with data
@@ -30,17 +37,11 @@ python3 manage.py dumpdata > <filename>.json
 
 Examples:
 ```
-# Generate seeddata for the gdocs table in the knowledgebase app and 
-# save in fixtures/knowledgebase-gdocs.json
 python3 manage.py dumpdata knowledgebase.gdocs > fixtures/knowledgebase-gdocs.json
-
-# Generate seed data for all tables in the auth app and save to auth.json.
 python3 manage.py dumpdata auth > auth.json
-
-# generate seed data for all tables in the database and save in alldata.json.
-python3 manage.py dumpdata > alldata.json # note: this will also include log data which you should manually delete
+python3 manage.py dumpdata > alldata.json 
 ```
-Here's an example for what a simple Person model might look like in JSON:
+Here's an example for what data for people model might look like in JSON:
 
 ```
 [
@@ -66,23 +67,12 @@ Here's an example for what a simple Person model might look like in JSON:
 ## Autogenerate Security Groups and Permissions (Authentication and Authorization) JSON
 `python3 manage.py dumpdata auth > auth.json`
 
+Remove unneeded data.
 
 ## Edit JSON file
-- **Format document**: Use your editor's autoformat for better readability.
-- **REMOVE NON-JSON**: The JSON file may have output that is generated before the JSON data.
-And here’s that same fixture as YAML:
-
-- model: myapp.person
-  pk: 1
-  fields:
-    first_name: John
-    last_name: Snow
-- model: myapp.person
-  pk: 2
-  fields:
-    first_name: Paul
-    last_name: McCartney
-You’ll store this data in a fixtures directory inside your app.
+- Format document**: Use your editor's autoformat for better readability.
+- Remove extraneous non-json**: The JSON file may have output that is generated before the JSON data.
+- Remove data for models if you don't want the data to be included.
 
 # Methods for Loading Data
 ## Manually Loading Data
@@ -111,7 +101,7 @@ For instance, let's say you add a new model books and then run makemigrations.  
 python3 manage.py loaddata <path to json data file>/book.json
 ```
 
-Method 3: Create a new sequenced load script
+Method 3: Create a new sequenced load script.  The script name should start with a sequence that comes after the last script. For example,if the last script is 0007_people.py and you want a script to load books data, you could call the script 0008_load_books.py.
 
 Example code:
 ```
@@ -138,4 +128,3 @@ class Migration(migrations.Migration):
 # Resources
 - [django 3.1 docs on initializing data](https://docs.djangoproject.com/en/3.1/howto/initial-data/)
 - [Automating Data Seed for Tests](https://rmdra08.medium.com/automate-data-seeding-in-tests-for-django-applications-67369373d6b9)
-
