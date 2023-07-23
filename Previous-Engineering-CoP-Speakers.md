@@ -14,7 +14,10 @@ Judson shared information and best practices regarding testing in software devel
 
 
 Contact Judson! <br>
-[LinkedIn](https://www.linkedin.com/in/judsonlester/) <br>
+[<img src="https://user-images.githubusercontent.com/107153148/175784204-a8670631-aa79-4465-8a69-56e6862ab565.png" width=30px>](https://github.com/nyarly) 
+[<img src="https://user-images.githubusercontent.com/107153148/175784128-d61b2e10-e2b6-496a-8cfc-0fe0903dad61.png" width=30px>](https://hackforla.slack.com/team/U9NFW84QK) 
+[<img src="https://github.com/hackforla/access-the-data/assets/98370780/c4843f76-3532-40ff-8467-ae4eebfd7e8c" width=30px>](https://www.linkedin.com/in/judsonlester/)
+
 
 ***
 ## 15 June 2023
@@ -38,9 +41,8 @@ Some words that describe Sukrutha:
 Sukrutha Bhadouria is a visionary technology leader with an unwavering passion for technology that shines through her noteworthy contributions to the industry. With publications and patents to her name, she showcases her expertise and fosters an innovative mindset. Her dedication to technology and sincere commitment to empowering underrepresented groups continue to profoundly impact the tech industry and the broader community.
 
 Contact Sukrutha! <br>
-[LinkedIn](https://www.linkedin.com/in/sukruthasays/) <br>
-[Girl Geek X](https://girlgeek.io/about/) <br>
-[Twitter](https://twitter.com/sukruthasays)
+[<img src="https://github.com/hackforla/access-the-data/assets/98370780/c4843f76-3532-40ff-8467-ae4eebfd7e8c" width=30px>](https://www.linkedin.com/in/sukruthasays/) | [Twitter](https://twitter.com/sukruthasays) | [Girl Geek X](https://girlgeek.io/about/) <br>
+
 ***
 ## 25 May 2023
 ### Jordan Harband <br>
@@ -61,6 +63,5 @@ He specializes in Open Source Software, JavaScript, node.js, CSS, HTML, Ruby on 
 Consider asking him about JavaScript, standards, frontend web development, full stack (frontend + backend + db) architecture design, and overall object oriented code optimization.
 
 Contact Jordan! <br>
-[<img src="https://user-images.githubusercontent.com/107153148/175784204-a8670631-aa79-4465-8a69-56e6862ab565.png" width=20px>](https://github.com/ljharb) <br>
-[LinkedIn](https://www.linkedin.com/in/ljharb) <br>
-[Twitter](https://twitter.com/ljharb)
+[<img src="https://user-images.githubusercontent.com/107153148/175784204-a8670631-aa79-4465-8a69-56e6862ab565.png" width=30px>](https://github.com/ljharb)
+[<img src="https://github.com/hackforla/access-the-data/assets/98370780/c4843f76-3532-40ff-8467-ae4eebfd7e8c" width=30px>](https://www.linkedin.com/in/ljharb) | [Twitter](https://twitter.com/ljharb)
