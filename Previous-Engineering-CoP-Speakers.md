@@ -7,7 +7,6 @@
 ![image](https://github.com/hackforla/engineering/assets/73868258/812317e3-291b-4936-9e0d-15c55b96dea2)
 <br>
 Judson shared information and best practices regarding testing in software development. Some words that describe Judson:
-* A few words to describe him:
 * DevOps Manager at Y Meadows Inc
 * Former Senior SWE at OpenTable
 * Co-owner: Logical Reality Design - a web application consultancy
