@@ -1,7 +1,8 @@
 ## 20 July 2023
 ### Judson Lester <br>
 **DevOps Manager at Y Meadows Inc | Co-Owner of Logical Reality Design** <br>\
-**[Find recording of talk here _*Coming Soon*_.]()** <br>
+**[Find recording of talk here.](https://drive.google.com/file/d/1FWMVjzQGMhRsYpP5AjGihXAdHDi5QA3l/view?usp=sharing)** <br>
+**[Find slide deck here.](https://docs.google.com/presentation/d/1MGebjv7e7Peiq3gf1mmr5vfHls2mL2_B3xbwINDUk1g/view?usp=sharing)** <br>
  
 ![image](https://github.com/hackforla/engineering/assets/73868258/812317e3-291b-4936-9e0d-15c55b96dea2)
 <br>
