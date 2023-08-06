@@ -6,10 +6,10 @@
 ### Engineering CoP Community Lead - Mentor Coordinator
 The Hack for LA Engineering Community of Practice is in need of a Community Lead to help organize Mentor Nights. A community lead is someone who can roll up their sleeves and create a space that supports and energizes the Engineers who make sure the Hack for LA projects are a success.
 
-About Mentor Nights
+**About Mentor Nights**
 There are four kinds of meetings we host for the weekly CoP meetings: the Speaker Series, Lightning Talks, Open Networking, and Mentor Nights.  Mentor Nights happen once a month and are scheduled at the Engineering CoP Leads meetings which happen after every Engineering CoP meeting on Thursdays.  At the Mentor Nights meetings we have our [mentors](https://github.com/hackforla/engineering/wiki/Community#engineering-cop-mentors) on-call to answer questions from the community.
 
-General duties of community leads (these responsibilities are shared with the other leads):
+*General duties of community leads (these responsibilities are shared with the other leads)**:
 * Keeping [wiki](https://github.com/hackforla/engineering/wiki) documentation up-to-date
 * Maintaining the [CoP Project Board](https://github.com/hackforla/engineering/projects/1)
 * Welcoming new Engineers on Slack after every onboarding
@@ -18,13 +18,13 @@ General duties of community leads (these responsibilities are shared with the ot
 * Participating in monthly planning meetings with the other CoP leads (UX/UI, Ops, Engineering, Data Science)
 * Onboarding/Offboarding other Engineering CoP leads
 
-Mentors Coordinator duties:
+**Mentors Coordinator duties**:
 * Planning and leading Mentor Nights
 * Coordinating mentor team
 * Recruiting mentors
 * On-boarding and off-boarding mentors
 
-Skills needed or willing to be learned:
+**Skills needed or willing to be learned**:
 * Creating GitHub issues
 * Kanban management
 * Agenda creation
@@ -32,13 +32,13 @@ Skills needed or willing to be learned:
 * Editing GitHub wikis
 * Team communication
 
-Time commitments: 5-6 hours a week
+**Time commitments: 5-6 hours a week**
 * 1 50-minute Engineering CoP meeting a _week_ - Thursdays
 * 1 25-minute Engineering CoP leads meeting a _week_ - Thursdays
 * 1 50-minute HfLA CoP leads meeting a _month_ - First Wednesdays
 * 3-4 hours of task work a _week_
 
-Who to communicate your interest to
+**Who to communicate your interest to**
 - Slack channel link: [#engineering](https://hackforla.slack.com/archives/C01CU709SER)
 - Slack name of person to contact in the channel: ajPrice, Micah Elm, Alejandro Gomez, Harrison Katz
 <br>
