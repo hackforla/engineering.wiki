@@ -9,7 +9,7 @@ The Hack for LA Engineering Community of Practice is in need of a Community Lead
 **About Mentor Nights**
 There are four kinds of meetings we host for the weekly CoP meetings: the Speaker Series, Lightning Talks, Open Networking, and Mentor Nights.  Mentor Nights happen once a month and are scheduled at the Engineering CoP Leads meetings which happen after every Engineering CoP meeting on Thursdays.  At the Mentor Nights meetings we have our [mentors](https://github.com/hackforla/engineering/wiki/Community#engineering-cop-mentors) on-call to answer questions from the community.
 
-*General duties of community leads (these responsibilities are shared with the other leads)**:
+**General duties of community leads (these responsibilities are shared with the other leads)**:
 * Keeping [wiki](https://github.com/hackforla/engineering/wiki) documentation up-to-date
 * Maintaining the [CoP Project Board](https://github.com/hackforla/engineering/projects/1)
 * Welcoming new Engineers on Slack after every onboarding
