@@ -24,6 +24,7 @@ There are four kinds of meetings we host for the weekly CoP meetings: the Speake
 * Planning and leading Mentor Nights
 * Coordinating mentor team
 * Recruiting mentors
+* Advertising Mentor Night on Slack the Monday before
 * On-boarding and off-boarding mentors
 
 **Skills needed or willing to be learned**:
