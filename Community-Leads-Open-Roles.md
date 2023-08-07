@@ -91,5 +91,5 @@ If you have joined Hack for LA to teach and lead, mentoring is right for you!
 
 ## Filled Roles
 
-Engineering CoP Community Co-Lead - Speaker Coordinator
+Engineering CoP Community Co-Lead - Speaker Coordinator <br>
 Engineering CoP Community Co-Lead - Lightning Talks Coordinator
