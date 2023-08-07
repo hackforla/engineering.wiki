@@ -87,3 +87,9 @@ If you have joined Hack for LA to teach and lead, mentoring is right for you!
 **Who to communicate your interest to**:
 - Slack channel link: [#engineering](https://hackforla.slack.com/archives/C01CU709SER)
 - Slack name of person to contact in the channel: ajPrice, Micah Elm, Alejandro Gomez, Harrison Katz
+
+
+## Filled Roles
+
+Engineering CoP Community Co-Lead - Speaker Coordinator
+Engineering CoP Community Co-Lead - Lightning Talks Coordinator
