@@ -1,7 +1,9 @@
-## Community Leads Open Roles
+## Current Open Roles
 
 [Engineering CoP Community Lead - Mentor Coordinator](https://github.com/hackforla/engineering/wiki/_new#engineering-cop-community-lead---mentor-coordinator) <br>
 [Engineering Mentor](https://github.com/hackforla/engineering/wiki/_new#software-engineer-mentors-wanted) <br>
+<br>
+<br>
 
 ### Engineering CoP Community Lead - Mentor Coordinator
 The Hack for LA Engineering Community of Practice is in need of a Community Lead team member to help organize Mentor Nights. A community lead is someone who can roll up their sleeves and work with others to create a space that supports and energizes the Engineers who make sure the Hack for LA projects are a success.
