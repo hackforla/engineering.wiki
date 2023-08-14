@@ -69,18 +69,20 @@ Here's an example for what data for people model might look like in JSON:
 
 # Methods for Loading Data Using Django loaddata Command
 
+The Django loaddata command populates a data model based on a JSON file generated with dumpddata or a JSON file with similar format.
+
 ## Loading Data from Shell Script
 The following is an example script for loading seeddata.  
 
 ```
 source scripts/set_dev.sh
-python3 manage.py loaddata <json data directory>/bookType.json
-python3 manage.py loaddata <json data directory>/emplyeeType.json
+python3 manage.py loaddata <json data directory>/bookTypes.json
+python3 manage.py loaddata <json data directory>/emplyeeTypes.json
 ...
 If you want to run this script multiple times without giving an error message, you can check if data already exists before running loadddata.
 
 ## Create Sequenced Migration Script 
-Create a new sequenced load script in the models directory.  The script name should start with a sequence that comes after the last script. For example,if the last script is 0007_people.py and you want a script to load books data, you could call the script 0008_loadBookTypes.py.  Django will keep track if you have executed the script.  If you are in initial stages of development and regenerating the model scripts. you will need to make sure not to delete these scripts.
+Create a new sequenced load script in the models directory.  The script name should start with a sequence that comes after the last script. For example,if the last script is 0007_person.py and you want a script to load books data, you could call the script 0008_loadBookTypes.py.  Django will keep track if you have executed the script.  If you are in initial stages of development and regenerating the model scripts. you will need to make sure not to delete these scripts.
 
 Example code:
 ```
