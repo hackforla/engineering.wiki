@@ -60,7 +60,7 @@ Here's an example for what data for people model might look like in JSON:
 ```
 
 ## Autogenerate Security Groups and Permissions (Authentication and Authorization) JSON
-`python3 manage.py dumpdata employeeType > employeeType.json`
+`python3 manage.py dumpdata auth > <json data directory>/auth.json`
 
 ## Edit JSON file
 - Format document**: Use your editor's autoformat for better readability.
