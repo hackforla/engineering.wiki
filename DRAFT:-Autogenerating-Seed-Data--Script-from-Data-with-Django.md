@@ -1,12 +1,12 @@
 # Overview
-This article describes how to autogenerate seed data when the data is entered into an existing database.
+Once you create your models in Django, you have various options on how to generate seed data.  This article describes how to autogenerate seed data scripts from data that has been entered into a database. This presumes you have a database with the models created that you will use as the source.
 
 # Setup
 These are general steps.  Your application may have more specific steps.  The steps presume you have set up the development environment for the app.
 
 - Setup (activate) python env
-- Identify directory for saving JSON files.  If none created, use `core/initial_data` if you want to be consistent with people depot.
-- If applicable, run script from terminal to set up dev environment settings that at a minimum sets DJANGO_SETTINGS_MODULE.  It may already be incorporated into your scripts.  Here is an example of a script:
+- Identify directory for saving JSON files.  If this is not decided, use `core/initial_data` if you to be consistent with people depot.
+- If applicable, run script from terminal to set up dev environment settings that at a minimum sets DJANGO_SETTINGS_MODULE.  This should point to a script that sets up your database.  It may already be incorporated into your scripts.  Here is an example of a script:
 ```
 #!/bin/bash
 (return 0 2>/dev/null) && sourced="true" || sourced="false"
@@ -17,7 +17,9 @@ fi
 export DJANGO_SETTINGS_MODULE=DjangoRestApisPostgreSQL.dev_settings
 ```
 
-# Create JSON file with data
+# Create JSON file with dumpdata
+
+The Django dumpdata commands dumps data from your selected database into a JSON formatted data.  You can then use those files in a script that uses the files.
 
 ## Autogenerate JSON
 You can use any of these commands to autogenerate JSON:
@@ -58,52 +60,36 @@ Here's an example for what data for people model might look like in JSON:
 ```
 
 ## Autogenerate Security Groups and Permissions (Authentication and Authorization) JSON
-`python3 manage.py dumpdata auth > auth.json`
-
-Remove unneeded data.
+`python3 manage.py dumpdata employeeType > employeeType.json`
 
 ## Edit JSON file
 - Format document**: Use your editor's autoformat for better readability.
 - Remove extraneous non-json**: The JSON file may have output that is generated before the JSON data.
 - Remove data for models if you don't want the data to be included.
 
-# Methods for Loading Data
-## Manually Loading Data
-- Run a script or run commands from terminal to load data.  This is the simplest of the three methods.
+# Methods for Loading Data Using Django loaddata Command
 
-Example script:
+## Loading Data from Shell Script
+The following is an example script for loading seeddata.  
+
 ```
 source scripts/set_dev.sh
-python3 manage.py loaddata <json data directory>/<filename>.json
-```
-## Modify migration
-Method 1: Create a script migrate-and-seed.sh that calls both migrate and seeddata.  This script can only be executed once for a database.
-```
-scrips/dev-settings.sh
-python3 manage.py migrate
-python3 manage.py loaddata <json data directory>/<filename>.json
-```
-Method 2: Add migration to existing sequenced model script.  
+python3 manage.py loaddata <json data directory>/bookType.json
+python3 manage.py loaddata <json data directory>/emplyeeType.json
+...
+If you want to run this script multiple times without giving an error message, you can check if data already exists before running loadddata.
 
-This can be useful if people are already using the application and are at different states of migration.  If you have not released and you want to delete and regenerate model scripts, the changes would get overridden.
-
-For instance, let's say you add a new model books and then run makemigrations.  You can modify 0006_books.py to populate books.  If you plan on regenerating scripts, the 0006_books.py may get deleted.
-
-```
-... (create book model)
-python3 manage.py loaddata <path to json data file>/book.json
-```
-
-Method 3: Create a new sequenced load script.  The script name should start with a sequence that comes after the last script. For example,if the last script is 0007_people.py and you want a script to load books data, you could call the script 0008_load_books.py.
+## Create Sequenced Migration Script 
+Create a new sequenced load script in the models directory.  The script name should start with a sequence that comes after the last script. For example,if the last script is 0007_people.py and you want a script to load books data, you could call the script 0008_loadBookTypes.py.  Django will keep track if you have executed the script.  If you are in initial stages of development and regenerating the model scripts. you will need to make sure not to delete these scripts.
 
 Example code:
 ```
-Script name: 0003_load_books.py
+Script name: 0008_loadBookTypes.py
 
 from django.db import migrations
 
 def loadJsonData(app, schema_editor):
-    print("Loading JSON data for books")
+    print("Loading JSON data for book rypwa")
     python3 manage.py loaddata <path to json data file>/book.json
 
     
@@ -111,7 +97,7 @@ class Migration(migrations.Migration):
 
 
     dependencies = [
-        ("knowledgebase", "0006_books"),
+        ("knowledgebase", "0006_book"),
     ]
 
     operations = [
