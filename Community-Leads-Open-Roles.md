@@ -42,7 +42,7 @@ There are four kinds of meetings we host for the weekly CoP meetings: the Speake
 * 3-4 hours of task work a _week_
 
 **Who to communicate your interest to**
-- Please fill out [this form](https://forms.gle/1mpb5jsfNv6egXhV9) to share your interest with the Engineering Leads team.
+Please fill out [this form](https://forms.gle/1mpb5jsfNv6egXhV9) to share your interest with the Engineering Leads team.
 <br>
 <br>
 
