@@ -42,8 +42,7 @@ There are four kinds of meetings we host for the weekly CoP meetings: the Speake
 * 3-4 hours of task work a _week_
 
 **Who to communicate your interest to**
-- Slack channel link: [#engineering](https://hackforla.slack.com/archives/C01CU709SER)
-- Slack name of person to contact in the channel: ajPrice, Micah Elm, Alejandro Gomez, Harrison Katz
+- Please fill out [this form] to share your interest with the Engineering Leads team.
 <br>
 <br>
 
