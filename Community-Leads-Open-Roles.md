@@ -85,8 +85,7 @@ If you have joined Hack for LA to teach and lead, mentoring is right for you!
       - other time spent answering questions on Slack or working with leads on development as needed
 
 **Who to communicate your interest to**:
-- Slack channel link: [#engineering](https://hackforla.slack.com/archives/C01CU709SER)
-- Slack name of person to contact in the channel: ajPrice, Micah Elm, Alejandro Gomez, Harrison Katz
+Please fill out [this form](https://forms.gle/X9afnETyto2cz8AU7) to share your interest with the Mentor Coordinator
 
 
 ## Filled Roles
