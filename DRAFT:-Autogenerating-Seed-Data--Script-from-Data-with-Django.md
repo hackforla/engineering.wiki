@@ -5,7 +5,7 @@ Once you create your models in Django, you have various options on how to genera
 These are general steps.  Your application may have more specific steps.  The steps presume you have set up the development environment for the app.
 
 - Setup (activate) python env
-- Identify directory for saving JSON files.  If this is not decided, use `core/initial_data` if you to be consistent with people depot.
+- Identify directory for saving JSON files.  The People Depot app uses `core/initial_data`.
 - If applicable, run script from terminal to set up dev environment settings that at a minimum sets DJANGO_SETTINGS_MODULE.  This should point to a script that sets up your database.  It may already be incorporated into your scripts.  Here is an example of a script:
 ```
 #!/bin/bash
@@ -78,8 +78,8 @@ The following is an example script for loading seeddata.
 source scripts/set_dev.sh
 python3 manage.py loaddata <json data directory>/bookTypes.json
 python3 manage.py loaddata <json data directory>/emplyeeTypes.json
-...
-If you want to run this script multiple times without giving an error message, you can check if data already exists before running loadddata.
+```
+To run this script multiple times without giving an error message, add code to check if data already exists before running loadddata.
 
 ## Create Sequenced Migration Script 
 Create a new sequenced load script in the models directory.  The script name should start with a sequence that comes after the last script. For example,if the last script is 0007_person.py and you want a script to load books data, you could call the script 0008_loadBookTypes.py.  Django will keep track if you have executed the script.  If you are in initial stages of development and regenerating the model scripts. you will need to make sure not to delete these scripts.
