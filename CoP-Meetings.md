@@ -8,8 +8,8 @@ The Engineering Community of Practice (CoP) meets every Thursday at 6:00pm PT ex
 **2023 August** - TENTATIVE SCHEDULE <br>
 3 August - PLANNING WEEK, NO MEETING <br>
 10 August - Lightning Talks - CANCELLED <br>
-17 August - TBD <br>
-24 August - Mentor Night <br>
+17 August - Mentor Night <br>
+24 August - Speaker: Tim Malsted <br>
 31 August - Open Networking <br>
 
 <br>
