@@ -1,6 +1,6 @@
 ## Current Open Roles
 
-[Engineering CoP Community Co-Lead - Mentor Coordinator](https://github.com/hackforla/engineering/wiki/_new#engineering-cop-community-lead---mentor-coordinator) <br>
+[Engineering CoP Community Co-Lead - Mentor Coordinator](https://github.com/hackforla/engineering/wiki/Community-Leads-Open-Roles#engineering-cop-community-co-lead---mentor-coordinator) <br>
 [Engineering Mentor](https://github.com/hackforla/engineering/wiki/Community-Leads-Open-Roles#engineering-mentor-wanted) <br>
 <br>
 <br>
