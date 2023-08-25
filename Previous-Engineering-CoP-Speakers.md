@@ -1,3 +1,22 @@
+## 24 August 203
+### Tim Malstead <br>
+**Senior Consultant Software Developer at Thoughtworks** <br>\
+**[Find recording of talk here.](https://drive.google.com/file/d/121UUbE_klTzDF8JJ02O_n1msyVIJrZ_3/view?usp=sharing)** <br>
+ 
+![image](https://github.com/hackforla/engineering/assets/73868258/4a1d82ed-da2c-4a84-b322-c0510f126675)
+<br>
+Tim shared a brief history of TypeScript and an interactive presentation showcasing it's advantageous and features, providing insights during his presentation and afterwards during a Q&A sessions.  
+Some words that describe Tim:
+* Technical Creative
+* Lover of metal, puns, history, and code
+
+
+
+Contact Tim! <br> 
+[<img src="https://github.com/hackforla/access-the-data/assets/98370780/c4843f76-3532-40ff-8467-ae4eebfd7e8c" width=30px>](https://www.linkedin.com/in/timmalstead/)
+
+
+***
 ## 20 July 2023
 ### Judson Lester <br>
 **DevOps Manager at Y Meadows Inc | Co-Owner of Logical Reality Design** <br>\
