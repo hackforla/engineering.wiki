@@ -1,14 +1,14 @@
 ## Engineering CoP Leads
 
-**Chelsey Beck** <br>
-Slack: [@Chelsey Beck](https://hackforla.slack.com/team/U01J93AQKSS) <br>
-GitHub: [@chelseybeck](https://github.com/chelseybeck) <br>
-LinkedIn: https://www.linkedin.com/in/chelsey-beck/ <br>
-
 **Alejandro Gomez** <br>
 Slack: [@Alejandro Gomez](https://hackforla.slack.com/team/U04HFRQ5Y12) <br>
 GitHub: [@agosmou](https://github.com/agosmou) <br>
 LinkedIn: https://www.linkedin.com/in/alegomez14 <br>
+
+**Chelsey Beck** <br>
+Slack: [@Chelsey Beck](https://hackforla.slack.com/team/U01J93AQKSS) <br>
+GitHub: [@chelseybeck](https://github.com/chelseybeck) <br>
+LinkedIn: https://www.linkedin.com/in/chelsey-beck/ <br>
 
 **Harrison Katz** <br>
 Slack: [@Harrison Katz](https://hackforla.slack.com/team/U04PFCPK6EP) <br>
