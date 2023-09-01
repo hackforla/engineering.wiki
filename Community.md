@@ -48,6 +48,11 @@ LinkedIn: https://www.linkedin.com/in/tony-delgado-willis/ <br>
 <br>
 <br>
 
+## Previous Engineering CoP Leads
+**AJ Price** <br>
+GitHub: [@mxajPrice](https://github.com/mxajPrice)
+LinkedIn: https://www.linkedin.com/in/mxajprice/
+
 ## Projects
 
 Check out what our engineers are up to on the [Hack for LA projects page](https://www.hackforla.org/projects/)!
