@@ -1,9 +1,9 @@
 ## Engineering CoP Leads
 
-**aj price** <br>
-Slack: [@ajPrice](https://hackforla.slack.com/team/U02UZ5BK8UB) <br>
-GitHub: [@mxajprice](https://github.com/mxajPrice) <br>
-LinkedIn: https://www.linkedin.com/in/mxajprice/ <br>
+**Chelsey Beck** <br>
+Slack: [@Chelsey Beck](https://hackforla.slack.com/team/U01J93AQKSS) <br>
+GitHub: [@chelseybeck](https://github.com/chelseybeck) <br>
+LinkedIn: https://www.linkedin.com/in/chelsey-beck/ <br>
 
 **Alejandro Gomez** <br>
 Slack: [@Alejandro Gomez](https://hackforla.slack.com/team/U04HFRQ5Y12) <br>
