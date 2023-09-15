@@ -20,11 +20,6 @@ Slack: [@Micah Elm](https://hackforla.slack.com/team/U04N8H0V72R) <br>
 GitHub: [@MicahBear](https://github.com/MicahBear) <br>
 LinkedIn: https://www.linkedin.com/in/mbelm/ <br>
 
-**Tim Malstead** <br>
-Slack: [@Timothy Malstead](https://hackforla.slack.com/team/UQJDADYHL) <br>
-GitHub: [@timmalstead](https://github.com/timmalstead) <br>
-LinkedIn: https://www.linkedin.com/in/timmalstead/ <br>
-
 <br>
 <br>
 
@@ -44,6 +39,11 @@ LinkedIn: https://www.linkedin.com/in/chelsey-beck/ <br>
 Slack: [@Judson](https://hackforla.slack.com/team/U9NFW84QK) <br>
 GitHub: [@nyarly](https://github.com/nyarly) <br>
 LinkedIn: https://www.linkedin.com/in/judsonlester/ <br>
+
+**Tim Malstead** <br>
+Slack: [@Timothy Malstead](https://hackforla.slack.com/team/UQJDADYHL) <br>
+GitHub: [@timmalstead](https://github.com/timmalstead) <br>
+LinkedIn: https://www.linkedin.com/in/timmalstead/ <br>
 
 **Tony Delgado-Willis** <br>
 Slack: [@TonyDW](https://hackforla.slack.com/team/U05422GPUQ2) <br>
