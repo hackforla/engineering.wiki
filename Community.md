@@ -20,6 +20,11 @@ Slack: [@Micah Elm](https://hackforla.slack.com/team/U04N8H0V72R) <br>
 GitHub: [@MicahBear](https://github.com/MicahBear) <br>
 LinkedIn: https://www.linkedin.com/in/mbelm/ <br>
 
+**Tim Malstead** <br>
+Slack: [@Timothy Malstead](https://hackforla.slack.com/team/UQJDADYHL) <br>
+GitHub: [@timmalstead](https://github.com/timmalstead) <br>
+LinkedIn: https://www.linkedin.com/in/timmalstead/ <br>
+
 <br>
 <br>
 
