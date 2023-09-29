@@ -13,9 +13,9 @@ The Engineering Community of Practice (CoP) meets every Thursday at 6:00pm PT ex
 
 **2023 October** <br>
 5 October - PLANNING WEEK, NO MEETING <br>
-12 October - Mentor Night <br>
+12 October - Home Unite Us - Aws Cognito <br>
 19 October - Speaker, [Nick Taylor](https://www.linkedin.com/in/nickytonline/) <br>
-26 October - Lightning Talks/Networking
+26 October - Mentor Night
 
 <br>
 <br>
