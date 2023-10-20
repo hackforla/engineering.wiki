@@ -102,7 +102,7 @@ There are four kinds of meetings we host for the weekly CoP meetings: the Speake
 * Participating in monthly planning meetings with the other CoP leads (UX/UI, Ops, Engineering, Data Science)
 * Onboarding/Offboarding other Engineering CoP leads
 
-**Mentors Coordinator duties**:
+**Speaker Series Co-Lead duties**:
 * Soliciting Speakers
 * Planning and leading Speaker Series
 * Advertising Speaker Series on Slack the Monday before
