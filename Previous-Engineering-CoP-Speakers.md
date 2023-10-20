@@ -4,7 +4,7 @@
 **[Find recording of talk here.](https://drive.google.com/file/d/1HPdzQrFP5QwXDnvx7jCFhaWatKTmh-3u/view?usp=sharing)** <br>
 **[Find slide deck here](https://nickyt.co/hack-for-la-2023)** <br>
 
-![image](https://www.nickyt.co/images/colour-headshot-500x500.jpg)
+<img src="https://www.nickyt.co/images/colour-headshot-500x500.jpg" width="300px" />
 <br>
 Nick shared his journey with open source and gave some tips to OSS beginners! He is a tenured developer with a long history of open source contributions. He is also a community leader, hosting live streams and mentoring others. Check out his chat with Hack for LA!
 
@@ -18,7 +18,8 @@ Contact Nick <br>
 **Senior Consultant Software Developer at Thoughtworks** <br>\
 **[Find recording of talk here.](https://drive.google.com/file/d/121UUbE_klTzDF8JJ02O_n1msyVIJrZ_3/view?usp=sharing)** <br>
  
-![image](https://github.com/hackforla/engineering/assets/73868258/4a1d82ed-da2c-4a84-b322-c0510f126675)
+<img src="https://github.com/hackforla/engineering/assets/73868258/4a1d82ed-da2c-4a84-b322-c0510f126675" width="300px" />
+
 <br>
 Tim shared a brief history of TypeScript and an interactive presentation showcasing it's advantageous and features, providing insights during his presentation and afterwards during a Q&A sessions.  
 Some words that describe Tim:
@@ -38,7 +39,7 @@ Contact Tim! <br>
 **[Find recording of talk here.](https://drive.google.com/file/d/1FWMVjzQGMhRsYpP5AjGihXAdHDi5QA3l/view?usp=sharing)** <br>
 **[Find slide deck here.](https://docs.google.com/presentation/d/1MGebjv7e7Peiq3gf1mmr5vfHls2mL2_B3xbwINDUk1g/view?usp=sharing)** <br>
  
-![image](https://github.com/hackforla/engineering/assets/73868258/812317e3-291b-4936-9e0d-15c55b96dea2)
+<img src="https://github.com/hackforla/engineering/assets/73868258/812317e3-291b-4936-9e0d-15c55b96dea2" width="300px" />
 <br>
 Judson shared information and best practices regarding testing in software development. Some words that describe Judson:
 * DevOps Manager at Y Meadows Inc
@@ -58,7 +59,7 @@ Contact Judson! <br>
 **Director of Engineering at Salesforce | CTO/Co-Founder of Girl Geek** <br>\
 **[Find recording of talk here.](https://drive.google.com/file/d/17CK40vhJsYNRUwpcLGCORsSI8dYEb0Sy/view?usp=sharing)** <br>
  
-![image](https://github.com/hackforla/engineering/assets/73868258/7cf7b6a8-2b6e-4f83-8e12-fb57dd6e4212)
+<img src="https://github.com/hackforla/engineering/assets/73868258/7cf7b6a8-2b6e-4f83-8e12-fb57dd6e4212" width="300px" />
 <br>
 Sukrutha shared her experience as an engineering leader and gender diversity advocate and provided tips to those new in the industry.
 Some words that describe Sukrutha:
@@ -74,14 +75,14 @@ Some words that describe Sukrutha:
 Sukrutha Bhadouria is a visionary technology leader with an unwavering passion for technology that shines through her noteworthy contributions to the industry. With publications and patents to her name, she showcases her expertise and fosters an innovative mindset. Her dedication to technology and sincere commitment to empowering underrepresented groups continue to profoundly impact the tech industry and the broader community.
 
 Contact Sukrutha! <br>
-[<img src="https://github.com/hackforla/access-the-data/assets/98370780/c4843f76-3532-40ff-8467-ae4eebfd7e8c" width=30px>](https://www.linkedin.com/in/sukruthasays/) | [Twitter](https://twitter.com/sukruthasays) | [Girl Geek X](https://girlgeek.io/about/) <br>
+[<img src="https://github.com/hackforla/access-the-data/assets/98370780/c4843f76-3532-40ff-8467-ae4eebfd7e8c" width=30px>](https://www.linkedin.com/in/sukruthasays/) | [X aka Twitter](https://twitter.com/sukruthasays) | [Girl Geek X](https://girlgeek.io/about/) <br>
 
 ***
 ## 25 May 2023
 ### Jordan Harband <br>
 **Open Source Maintainer** <br>\
 **[Find recording of talk here.](https://drive.google.com/file/d/1BhSjFwTRiqSV18NMDr6QerebLpccxM8J/view?usp=drive_link)** <br>
-![j-harband](https://github.com/hackforla/engineering/assets/98370780/2057735b-e2b4-4758-8f0e-9ab561f13436) <br>
+<img src="https://github.com/hackforla/engineering/assets/98370780/2057735b-e2b4-4758-8f0e-9ab561f13436" width="300px" />
 Jordan shared his experience as an open source maintainer and provided tips to those new in the industry.
 Jordan wears many hats. To name a few:
 * Open Source maintainer
@@ -97,4 +98,4 @@ Consider asking him about JavaScript, standards, frontend web development, full 
 
 Contact Jordan! <br>
 [<img src="https://user-images.githubusercontent.com/107153148/175784204-a8670631-aa79-4465-8a69-56e6862ab565.png" width=30px>](https://github.com/ljharb)
-[<img src="https://github.com/hackforla/access-the-data/assets/98370780/c4843f76-3532-40ff-8467-ae4eebfd7e8c" width=30px>](https://www.linkedin.com/in/ljharb) | [Twitter](https://twitter.com/ljharb)
+[<img src="https://github.com/hackforla/access-the-data/assets/98370780/c4843f76-3532-40ff-8467-ae4eebfd7e8c" width=30px>](https://www.linkedin.com/in/ljharb) | [X aka Twitter](https://twitter.com/ljharb)
