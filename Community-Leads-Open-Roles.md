@@ -87,7 +87,7 @@ If you have joined Hack for LA to teach and lead, mentoring is right for you!
 **Who to communicate your interest to**:
 Please fill out [this form](https://forms.gle/X9afnETyto2cz8AU7) to share your interest with the Mentor Coordinator
 
-### Engineering CoP Community Co-Lead - Speaker Coordinator (Starting Jan 2024)
+### Engineering CoP Community Co-Lead - Speaker Coordinator
 The Hack for LA Engineering Community of Practice is in need of an Engineering CoP Community Co-Lead to help organize the Speaker Series. This is a great opportunity for networking where the individual would solicit speakers to present and share their knowledge and experience with the Hack for LA community!
 
 **Speaker Series**:<br>
