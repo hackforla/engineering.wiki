@@ -87,8 +87,46 @@ If you have joined Hack for LA to teach and lead, mentoring is right for you!
 **Who to communicate your interest to**:
 Please fill out [this form](https://forms.gle/X9afnETyto2cz8AU7) to share your interest with the Mentor Coordinator
 
+### Engineering CoP Community Co-Lead - Speaker Coordinator (Starting Jan 2024)
+The Hack for LA Engineering Community of Practice is in need of an Engineering CoP Community Co-Lead to help organize the Speaker Series. This is a great opportunity for networking where the individual would solicit speakers to present and share their knowledge and experience with the Hack for LA community!
+
+**Speaker Series**:<br>
+There are four kinds of meetings we host for the weekly CoP meetings: the Speaker Series, Lightning Talks, Open Networking, and Mentor Nights.  Speaker Series happen once a month and are scheduled at the Engineering CoP Leads meetings which happen after every Engineering CoP meeting on Thursdays.  This is a great opportunity for networking where the individual would solicit speakers to present and share their knowledge and experience with the Hack for LA community! Previous speakers can be found in the [wiki](https://github.com/hackforla/engineering/wiki/Previous-Engineering-CoP-Speakers)
+
+**Shared lead duties**:
+* Keeping [wiki](https://github.com/hackforla/engineering/wiki) documentation up-to-date
+* Maintaining the [CoP Project Board](https://github.com/hackforla/engineering/projects/1)
+* Welcoming new Engineers on Slack after every onboarding
+* Analyzing and improving programming for community
+* Creating agendas for the weekly [CoP](https://github.com/hackforla/engineering/issues/58) and [CoP Leads](https://github.com/hackforla/engineering/issues/42) meetings
+* Participating in monthly planning meetings with the other CoP leads (UX/UI, Ops, Engineering, Data Science)
+* Onboarding/Offboarding other Engineering CoP leads
+
+**Mentors Coordinator duties**:
+* Soliciting Speakers
+* Planning and leading Speaker Series
+* Advertising Speaker Series on Slack the Monday before
+* Updating wiki after
+
+**Skills needed or willing to be learned**:
+* Creating GitHub issues
+* Kanban management
+* Agenda creation
+* Creating and managing Zoom rooms
+* Editing GitHub wikis
+* Team communication
+
+**Time commitments: 5-6 hours a week**
+* 1 50-minute Engineering CoP meeting a _week_ - Thursdays
+* 1 25-minute Engineering CoP leads meeting a _week_ - Thursdays
+* 1 50-minute HfLA CoP leads meeting a _month_ - First Wednesdays
+* 3-4 hours of task work a _week_
+
+**Who to communicate your interest to**
+Please fill out [this form](https://forms.gle/1mpb5jsfNv6egXhV9) to share your interest with the Engineering Leads team.
+<br>
+<br>
 
 ## Filled Roles
 
-Engineering CoP Community Co-Lead - Speaker Coordinator <br>
 Engineering CoP Community Co-Lead - Lightning Talks Coordinator
