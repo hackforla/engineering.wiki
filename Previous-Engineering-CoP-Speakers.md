@@ -1,3 +1,17 @@
+## 19 October 203
+### Nick Taylor <br>
+**Senior Software Developer at OpenSauced** <br>\
+**[Find recording of talk here.](https://drive.google.com/file/d/1HPdzQrFP5QwXDnvx7jCFhaWatKTmh-3u/view?usp=sharing) and the [slide deck here](https://nickyt.co/hack-for-la-2023)** <br>
+ 
+![image](https://www.nickyt.co/images/colour-headshot-500x500.jpg)
+<br>
+Nick shared his journey with open source and gave some tips to OSS beginners! 
+
+Contact Nick! <br> 
+[<img src="https://github.com/hackforla/access-the-data/assets/98370780/c4843f76-3532-40ff-8467-ae4eebfd7e8c" width=30px>](https://www.linkedin.com/in/nickytonline)
+
+
+***
 ## 24 August 203
 ### Tim Malstead <br>
 **Senior Consultant Software Developer at Thoughtworks** <br>\
