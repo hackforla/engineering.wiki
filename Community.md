@@ -10,11 +10,6 @@ Slack: [@Chelsey Beck](https://hackforla.slack.com/team/U01J93AQKSS) <br>
 GitHub: [@chelseybeck](https://github.com/chelseybeck) <br>
 LinkedIn: https://www.linkedin.com/in/chelsey-beck/ <br>
 
-**Harrison Katz** <br>
-Slack: [@Harrison Katz](https://hackforla.slack.com/team/U04PFCPK6EP) <br>
-GitHub: [@hkatzdev](https://github.com/hkatzdev) <br>
-LinkedIn: https://www.linkedin.com/in/hkatzdev/ <br>
-
 **Micah Elm** <br>
 Slack: [@Micah Elm](https://hackforla.slack.com/team/U04N8H0V72R) <br>
 GitHub: [@MicahBear](https://github.com/MicahBear) <br>
@@ -57,6 +52,10 @@ LinkedIn: https://www.linkedin.com/in/tony-delgado-willis/ <br>
 **AJ Price** <br>
 GitHub: [@mxajPrice](https://github.com/mxajPrice)
 LinkedIn: https://www.linkedin.com/in/mxajprice/
+
+**Harrison Katz** <br>
+GitHub: [@hkatzdev](https://github.com/hkatzdev) 
+LinkedIn: https://www.linkedin.com/in/hkatzdev/ 
 
 ## Projects
 
