@@ -49,13 +49,14 @@ LinkedIn: https://www.linkedin.com/in/tony-delgado-willis/ <br>
 <br>
 
 ## Previous Engineering CoP Leads
+**Harrison Katz** <br>
+GitHub: [@hkatzdev](https://github.com/hkatzdev) 
+LinkedIn: https://www.linkedin.com/in/hkatzdev/ 
+
 **AJ Price** <br>
 GitHub: [@mxajPrice](https://github.com/mxajPrice)
 LinkedIn: https://www.linkedin.com/in/mxajprice/
 
-**Harrison Katz** <br>
-GitHub: [@hkatzdev](https://github.com/hkatzdev) 
-LinkedIn: https://www.linkedin.com/in/hkatzdev/ 
 
 ## Projects
 
