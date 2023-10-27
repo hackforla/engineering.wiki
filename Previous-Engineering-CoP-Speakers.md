@@ -1,4 +1,4 @@
-## 19 October 203
+## 19 October 2023
 ### Nick Taylor <br>
 **Senior Software Developer at OpenSauced** <br>\
 **[Find recording of talk here.](https://drive.google.com/file/d/1HPdzQrFP5QwXDnvx7jCFhaWatKTmh-3u/view?usp=sharing)** <br>
