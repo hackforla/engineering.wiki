@@ -5,12 +5,6 @@ The Engineering Community of Practice (CoP) meets every Thursday at 6:00pm PT ex
 
 ## Schedule
 
-**2023 September** <br>
-7 September - PLANNING WEEK, NO MEETING <br>
-14 September - Mentor Night <br>
-21 September - Lighting Talks <br>
-28 September - Networking <br>
-
 **2023 October** <br>
 5 October - PLANNING WEEK, NO MEETING <br>
 12 October - Home Unite Us - Cognito Presentation <br>
