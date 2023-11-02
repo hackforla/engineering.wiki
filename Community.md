@@ -15,6 +15,11 @@ Slack: [@Micah Elm](https://hackforla.slack.com/team/U04N8H0V72R) <br>
 GitHub: [@MicahBear](https://github.com/MicahBear) <br>
 LinkedIn: https://www.linkedin.com/in/mbelm/ <br>
 
+**Zeke Arany-Lucas** <br>
+Slack: [@Zeke Arany-Lucas](https://hackforla.slack.com/team/U062KFUJFU5) <br>
+GitHub: [@ZekeAranyLucas](https://github.com/ZekeAranyLucas) <br>
+Linkedin: https://www.linkedin.com/in/zeke-arany-lucas/ <br>
+
 <br>
 <br>
 
