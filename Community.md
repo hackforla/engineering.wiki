@@ -1,10 +1,5 @@
 ## Engineering CoP Leads
 
-**Alejandro Gomez** <br>
-Slack: [@Alejandro Gomez](https://hackforla.slack.com/team/U04HFRQ5Y12) <br>
-GitHub: [@agosmou](https://github.com/agosmou) <br>
-LinkedIn: https://www.linkedin.com/in/alegomez14 <br>
-
 **Chelsey Beck** <br>
 Slack: [@Chelsey Beck](https://hackforla.slack.com/team/U01J93AQKSS) <br>
 GitHub: [@chelseybeck](https://github.com/chelseybeck) <br>
@@ -54,12 +49,17 @@ LinkedIn: https://www.linkedin.com/in/tony-delgado-willis/ <br>
 <br>
 
 ## Previous Engineering CoP Leads
+**Alejandro Gomez** <br>
+Slack: [@Alejandro Gomez](https://hackforla.slack.com/team/U04HFRQ5Y12) <br>
+GitHub: [@agosmou](https://github.com/agosmou) <br>
+LinkedIn: https://www.linkedin.com/in/alegomez14 <br>
+
 **Harrison Katz** <br>
-GitHub: [@hkatzdev](https://github.com/hkatzdev) 
+GitHub: [@hkatzdev](https://github.com/hkatzdev) <br>
 LinkedIn: https://www.linkedin.com/in/hkatzdev/ 
 
 **AJ Price** <br>
-GitHub: [@mxajPrice](https://github.com/mxajPrice)
+GitHub: [@mxajPrice](https://github.com/mxajPrice) <br>
 LinkedIn: https://www.linkedin.com/in/mxajprice/
 
 
