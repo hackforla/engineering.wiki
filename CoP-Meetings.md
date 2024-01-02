@@ -1,31 +1,26 @@
 The Engineering Community of Practice (CoP) meets every Thursday at 6:00pm PT except during planning weeks, which happen the first week of each month.  We organize a variety of programs of speakers, mentoring sessions, and lightning talks.  Find out more below!
 
-<br>
-<br>
-
 ## Schedule
 
-**2023 October** <br>
-5 October - PLANNING WEEK, NO MEETING <br>
-12 October - Home Unite Us - Cognito Presentation <br>
-19 October - Speaker, [Nick Taylor](https://www.linkedin.com/in/nickytonline/) <br>
-26 October - Mentor Night (Halloween Themed)
+**2024 January** <br>
+4 January - PLANNING WEEK, NO MEETING <br>
+11 January - TBD <br>
+18 January - TBD <br>
+25 January - TBD
 
-**2023 November** <br>
-2 November - PLANNING WEEK, NO MEETING <br>
-9 November - Networking <br>
-16 November - Speaker, [TBD](https://www.github.com/hackforla) <br>
-23 November - Thanksgiving (NO Meeting) <br>
-30 November - Mentor Night (Last Meeting 2023)
+**2024 February** <br>
+1 February - PLANNING WEEK, NO MEETING <br>
+8 February - TBD <br>
+15 February - TBD <br>
+22 February - TBD <br>
+29 February - TBD
 
-<br>
-<br>
+---
 
 ## How to participate
 To get onto the calendar invites, send your email with your request to one of the [Engineering CoP leads](https://github.com/hackforla/engineering/wiki/Community#engineering-cop-leads) on Slack.
 
-<br>
-<br>
+---
 
 ## Programs we organize
 
