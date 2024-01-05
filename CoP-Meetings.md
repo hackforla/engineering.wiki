@@ -1,17 +1,17 @@
-The Engineering Community of Practice (CoP) meets every Thursday at 6:00pm PT except during planning weeks, which happen the first week of each month.  We organize a variety of programs of speakers, mentoring sessions, and lightning talks.  Find out more below!
+The Engineering Community of Practice (CoP) meets every Thursday at 6:00pm PT except during planning weeks, which happen the first week of each month.  We organize a variety of programs of speakers, mentoring sessions, and career development.  Find out more below!
 
 ## Schedule
 
 **2024 January** <br>
 4 January - PLANNING WEEK, NO MEETING <br>
 11 January - Mentor Night <br>
-18 January - Professional Development <br>
+18 January - Career Development <br>
 25 January - Speaker TBD
 
 **2024 February** <br>
 1 February - PLANNING WEEK, NO MEETING <br>
 8 February - Mentor Night <br>
-15 February - Professional Development <br>
+15 February - Career Development <br>
 22 February - Speaker TBD <br>
 29 February - Mentor Night
 
@@ -38,7 +38,7 @@ Are you stuck on a problem with your project?  Is there a process that you feel 
 
 ---
 
-### Professional Development
+### Career Development
 Once a month we meet with the intention of providing support to developers wishing to grow their career.
 - Mock interviews
 - Live coding practice
