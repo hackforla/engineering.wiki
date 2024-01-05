@@ -29,19 +29,15 @@ Once a month we ask an established software engineer to come share what projects
 
 Find recordings of previous talks [here](https://github.com/hackforla/engineering/wiki/Previous-Engineering-CoP-Speakers).
 
-_Are you an established engineering professional who would like to give a 30 minute presentation on your experiences and best practices?  Send a Slack message to [Alejandro Gomez](https://hackforla.slack.com/team/U04HFRQ5Y12) or email the Engineering CoP leads at engineering@hackforla.org._
+_Are you an established engineering professional who would like to give a 30-minute presentation on your experiences and best practices?  Send a Slack message to one of our [Engineering CoP leads](https://github.com/hackforla/engineering/wiki/Community#engineering-cop-leads) or email us at engineering@hackforla.org._
 <br>
 <br>
 
 ### Mentor Nights
 Are you stuck on a problem with your project?  Is there a process that you feel you could be doing better?  Then stop by our once-a-month Mentor Nights where [Engineering CoP Mentors](https://github.com/hackforla/engineering/wiki/Community#engineering-cop-mentors) will be hanging out to help answer your questions.
 
-_Are you a senior engineer who would like to mentor others?  Please reach out to [aj price](https://hackforla.slack.com/team/U02UZ5BK8UB) with your LinkedIn profile and request._
-
 ### Professional Development
 - Mock interviews
 - Live coding practice
 - Resume review
 - LinkedIn assistance
-
-_Want your five minutes?  Find out how to sign up for Lightning Talks [here](https://github.com/hackforla/engineering/wiki/Lightning-Talks-%E2%9A%A1)._
