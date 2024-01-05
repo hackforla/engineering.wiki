@@ -30,14 +30,16 @@ Once a month we ask an established software engineer to come share what projects
 Find recordings of previous talks [here](https://github.com/hackforla/engineering/wiki/Previous-Engineering-CoP-Speakers).
 
 _Are you an established engineering professional who would like to give a 30-minute presentation on your experiences and best practices?  Send a Slack message to one of our [Engineering CoP leads](https://github.com/hackforla/engineering/wiki/Community#engineering-cop-leads) or email us at engineering@hackforla.org._
-<br>
-<br>
+
+---
 
 ### Mentor Nights
 Are you stuck on a problem with your project?  Is there a process that you feel you could be doing better?  Then stop by our once-a-month Mentor Nights where [Engineering CoP Mentors](https://github.com/hackforla/engineering/wiki/Community#engineering-cop-mentors) will be hanging out to help answer your questions.
 
+---
+
 ### Professional Development
-Once a month we meet with the intention of providing support to developers wishing to grow their career
+Once a month we meet with the intention of providing support to developers wishing to grow their career.
 - Mock interviews
 - Live coding practice
 - Resume review
