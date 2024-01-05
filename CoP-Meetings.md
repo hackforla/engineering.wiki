@@ -5,15 +5,15 @@ The Engineering Community of Practice (CoP) meets every Thursday at 6:00pm PT ex
 **2024 January** <br>
 4 January - PLANNING WEEK, NO MEETING <br>
 11 January - Mentor Night <br>
-18 January - TBD <br>
+18 January - Professional Development <br>
 25 January - Speaker TBD
 
 **2024 February** <br>
 1 February - PLANNING WEEK, NO MEETING <br>
-8 February - TBD <br>
-15 February - TBD <br>
-22 February - TBD <br>
-29 February - TBD
+8 February - Mentor Night <br>
+15 February - Professional Development <br>
+22 February - Speaker TBD <br>
+29 February - Mentor Night
 
 ---
 
@@ -37,10 +37,11 @@ _Are you an established engineering professional who would like to give a 30 min
 Are you stuck on a problem with your project?  Is there a process that you feel you could be doing better?  Then stop by our once-a-month Mentor Nights where [Engineering CoP Mentors](https://github.com/hackforla/engineering/wiki/Community#engineering-cop-mentors) will be hanging out to help answer your questions.
 
 _Are you a senior engineer who would like to mentor others?  Please reach out to [aj price](https://hackforla.slack.com/team/U02UZ5BK8UB) with your LinkedIn profile and request._
-<br>
-<br>
 
-### Lightning Talks
-It's valuable to get insights from professionals who are more established in their careers, but it is also valuable to hear from your peers.  Once a month we will be hosting Lightning Talks where members of the Engineering CoP will have 4-5 minutes where they can present on a relevant topic of their choosing.
+### Professional Development
+- Mock interviews
+- Live coding practice
+- Resume review
+- LinkedIn assistance
 
 _Want your five minutes?  Find out how to sign up for Lightning Talks [here](https://github.com/hackforla/engineering/wiki/Lightning-Talks-%E2%9A%A1)._
