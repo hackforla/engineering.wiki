@@ -37,6 +37,7 @@ _Are you an established engineering professional who would like to give a 30-min
 Are you stuck on a problem with your project?  Is there a process that you feel you could be doing better?  Then stop by our once-a-month Mentor Nights where [Engineering CoP Mentors](https://github.com/hackforla/engineering/wiki/Community#engineering-cop-mentors) will be hanging out to help answer your questions.
 
 ### Professional Development
+Once a month we meet with the intention of providing support to developers wishing to grow their career
 - Mock interviews
 - Live coding practice
 - Resume review
