@@ -38,7 +38,7 @@ Are you stuck on a problem with your project?  Is there a process that you feel 
 
 ---
 
-### Career Development
+### Career Nights
 Once a month we meet with the intention of providing support to developers wishing to grow their career.
 - Mock interviews
 - Live coding practice
