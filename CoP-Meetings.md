@@ -11,7 +11,7 @@ The Engineering Community of Practice (CoP) meets every Thursday at 6:00pm PT ex
 **2024 February** <br>
 1 February - PLANNING WEEK, NO MEETING <br>
 8 February - Mentor Night <br>
-15 February - Career Night <br>
+15 February - Career Night | Github Profiles & Portfolios <br>
 22 February - Speaker TBD <br>
 29 February - Mentor Night
 
