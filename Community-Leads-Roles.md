@@ -144,44 +144,16 @@ There are four kinds of meetings we host for the weekly CoP meetings: the Speake
 * Editing GitHub wikis
 * Team communication
 
-**Time commitments: 5-6 hours a week**
+**Time commitments: 4-5 hours a week**
 * 1 50-minute Engineering CoP meeting a _week_ - Thursdays
 * 1 25-minute Engineering CoP leads meeting a _week_ - Thursdays
 * 1 50-minute HfLA CoP leads meeting a _month_ - First Wednesdays
-* 3-4 hours of task work a _week_
+* 2-3 hours of task work a _week_
 
 **Who to communicate your interest to**
-Please fill out [this form](https://forms.gle/1mpb5jsfNv6egXhV9) to share your interest with the Engineering Leads team.
-<br>
-<br>
-
-### Engineering Mentors Wanted!
-_Posted on Developer Open Roles board [here](https://github.com/hackforla/engineering/projects/2)._
-
-**Who we are**:
-The Engineering Community of Practice is a group of software engineers and technologists who are trying to make a positive impact on local communities and hone their professional skills. As a subset of [Hack for LA](https://www.hackforla.org/) (HfLA), we exchange information on Slack and [meet once a week](https://github.com/hackforla/engineering/wiki/CoP-Meetings) to network, discuss career goals, exchange knowledge, and have industry professionals share their experience with us.
-
-**About the Mentor Role**:
-Most Hack for LA engineering volunteers are junior level and need help and guidance on their projects, best practices, and career development.  The role of our mentors is to engage with other engineers on Slack and at our monthly Mentor Night meeting to answer questions and empower those looking to start a new career, switch careers, or who just want deeper knowledge.
-
-If you have joined Hack for LA to teach and lead, mentoring is right for you!
-
-**Duties include**:
-- Working with the [Engineering CoP leads](https://github.com/hackforla/engineering/wiki/Community#engineering-cop-leads) to nurture the community and mentorship program
-- Interacting with the engineering community on [Slack](https://hackforla.slack.com/archives/C01CU709SER)
-- Answering questions at [Mentor Nights](https://github.com/hackforla/engineering/wiki/CoP-Meetings#mentor-nights)
-
-**Requirements for mentors**:
-- Be willing to share knowledge
-
-**Time commitment**:
-   - 2-3 hours a month
-      - 1 50-minute Engineering CoP meeting a month
-      - 1 or 2 15-minute meetings with leads to give feedback on CoP meetings a month
-      - other time spent answering questions on Slack or working with leads on development as needed
-
-**Who to communicate your interest to**:
 Reach out to one of our [current leads](https://github.com/hackforla/engineering/wiki/Community#engineering-cop-leads) via Slack or post your interest in the #engineering Slack channel
+<br>
+<br>
 
 ### Engineering Mentors Wanted!
 _Posted on Developer Open Roles board [here](https://github.com/hackforla/engineering/projects/2)._
