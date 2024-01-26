@@ -5,10 +5,10 @@ Slack: [@Adam Abundis](https://hackforla.slack.com/team/UJML6CY49) <br>
 GitHub: [@abuna1985](https://github.com/abuna1985) <br>
 LinkedIn: https://linkedin.com/in/adam-abundis <br>
 
-**Chelsey Beck** <br>
-Slack: [@Chelsey Beck](https://hackforla.slack.com/team/U01J93AQKSS) <br>
-GitHub: [@chelseybeck](https://github.com/chelseybeck) <br>
-LinkedIn: https://www.linkedin.com/in/chelsey-beck/ <br>
+**Heejung Hong** <br>
+Slack: [@Heejung Hong](https://hackforla.slack.com/team/U064M7X48SY) <br>
+GitHub: [@heejung-hong](https://github.com/heejung-hong) <br>
+LinkedIn: https://www.linkedin.com/in/heejung-hong/ <br>
 
 **Micah Elm** <br>
 Slack: [@Micah Elm](https://hackforla.slack.com/team/U04N8H0V72R) <br>
@@ -54,6 +54,12 @@ LinkedIn: https://www.linkedin.com/in/tony-delgado-willis/ <br>
 <br>
 
 ## Previous Engineering CoP Leads
+
+**Chelsey Beck** <br>
+Slack: [@Chelsey Beck](https://hackforla.slack.com/team/U01J93AQKSS) <br>
+GitHub: [@chelseybeck](https://github.com/chelseybeck) <br>
+LinkedIn: https://www.linkedin.com/in/chelsey-beck/ <br>
+
 **Alejandro Gomez** <br>
 Slack: [@Alejandro Gomez](https://hackforla.slack.com/team/U04HFRQ5Y12) <br>
 GitHub: [@agosmou](https://github.com/agosmou) <br>
