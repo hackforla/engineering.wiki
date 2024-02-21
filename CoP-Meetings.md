@@ -12,7 +12,7 @@ The Engineering Community of Practice (CoP) meets every Thursday at 6:00pm PT ex
 1 February - Mentor Night <br>
 8 February - PLANNING WEEK, NO MEETING <br>
 15 February - Career Night | Github Profiles & Portfolios Review<br>
-22 February - Speaker TBD <br>
+22 February - Speaker | [Carter Baxter](https://www.linkedin.com/in/carter-baxter) <br>
 29 February - Mentor Night
 
 ---
