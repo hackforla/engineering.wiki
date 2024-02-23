@@ -1,6 +1,20 @@
+## 26 January 2024
+### Christopher Drake<br>
+**Research Software Engineer** <br> 
+:speech_balloon: Topic: Fireside chat about non-traditional career paths and how to blend opportunities with motivations. <br>
+**[Find recording of talk here.](https://drive.google.com/file/d/1biULvTni2ta2yAEd8UmGzyNxkTtxfyzw/view?usp=sharing)** <br>
+
+<img src="Chris_Drake" width="300px" />
+<br>
+Chris is a full-stack software developer and intelligence analyst with more than 20 years of experience solving problems and building applications at Microsoft, the US Army, and Google. Currently, he is a Research Software Engineer at the University of South Carolina, where he is actively involved in the [NiiVue](https://github.com/niivue/niivue) project, a visualization tool for neuro-imaging that can run on any operating system and any web device (phone, tablet, computer). He waited until he was 10 years into his career to get his computer science degree!
+<br>
+Watch and learn what has kept Chris at the forefront of the ever-evolving tech landscape.
+<br>
+Chris’s [LinkedIn](https://www.linkedin.com/in/christopher-drake-73609315/) and [Github](https://github.com/cdrake).<br>
+
 ## 19 October 2023
 ### Nick Taylor <br>
-**Senior Software Developer at OpenSauced** <br>\
+**Senior Software Developer at OpenSauced** <br>
 **[Find recording of talk here.](https://drive.google.com/file/d/1HPdzQrFP5QwXDnvx7jCFhaWatKTmh-3u/view?usp=sharing)** <br>
 **[Find slide deck here](https://nickyt.co/hack-for-la-2023)** <br>
 
