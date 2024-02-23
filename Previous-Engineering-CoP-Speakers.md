@@ -1,3 +1,19 @@
+## 22 February 2024
+### Carter Baxter
+**Tech Director (and sometimes hacker)**
+
+:speech_balloon: Topic: Fireside chat about civic tech, legacy codebases, balancing old and new, and just trying things out.
+
+**[Find recording of talk here.](https://drive.google.com/file/d/18n1aWLPiDLmc4q9nTNTSVIGMirrpF9E8/view?usp=sharing)**
+
+<img src="https://github.com/hackforla/engineering/assets/93434462/987bd575-dfe7-4700-acda-cab6a382bef9" width="300px" />
+
+Carter was a half-decent software developer before getting shuffled off into manager-land. Most recently he was Chief Agile Delivery Officer for eSimplicity, working mostly on data problems with CMS. Before that, he was Director of Engineering for Ad Hoc, working on VA problems, and before that he did a tour with 18F, where he was Director of Engineering and Chief of Practices, among other things. He still likes to tinker with different engineering problems as side projects, like creating a [dad joke meme generator](https://dadjoke.fly.dev/) with the http://fatherhood.gov/API, building [Pear, a text comparison tool](https://pear.fly.dev/) to dabble in Natural Language Processing. And most recently, he used ChatGPT to [modernize MarkItUp](https://another.rodeo/markitup/) after it had been abandoned as jquery declined.
+
+:star: Come learn what keeps Carter coming back to civic tech.
+
+**Check out Carter’s [blog](https://another.rodeo/), [LinkedIn](https://www.linkedin.com/in/carter-baxter) and [github](https://github.com/tBaxter).**
+
 ## 26 January 2024
 ### Christopher Drake
 **Research Software Engineer**
@@ -13,9 +29,9 @@
 Chris is a full-stack software developer and intelligence analyst with over 20 years of experience solving problems and building applications at Microsoft, the US Army, and Google. Currently, he is a Research Software Engineer at the University of South Carolina, where he is actively involved in the [NiiVue](https://github.com/niivue/niivue) project, a visualization tool for neuro-imaging that can run on any operating system and any web device (phone, tablet, computer). He waited until 10 years into his career to get his computer science degree!
 
 
-Watch and learn what has kept Chris at the forefront of the ever-evolving tech landscape.<br>
+:star: Watch and learn what has kept Chris at the forefront of the ever-evolving tech landscape.<br>
 
-**Chris’s [LinkedIn](https://www.linkedin.com/in/christopher-drake-73609315/) and [Github](https://github.com/cdrake).**
+**Check out Chris’s [LinkedIn](https://www.linkedin.com/in/christopher-drake-73609315/) and [Github](https://github.com/cdrake).**
 
 ## 19 October 2023
 ### Nick Taylor <br>
