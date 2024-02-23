@@ -2,12 +2,6 @@ The Engineering Community of Practice (CoP) meets every Thursday at 6:00pm PT ex
 
 ## Schedule
 
-**2024 January** <br>
-4 January - PLANNING WEEK, NO MEETING <br>
-11 January - Mentor Night <br>
-18 January - Career Night | Résumé Review <br>
-25 January - Speaker | [Fireside chat w/ Chris Drake](https://github.com/hackforla/engineering/issues/87)
-
 **2024 February** <br>
 1 February - Mentor Night <br>
 8 February - PLANNING WEEK, NO MEETING <br>
