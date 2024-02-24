@@ -1,5 +1,6 @@
 # Welcome to the engineering wiki!
 _Pardon the mess, we are still working on this space._
+
 We are in the process of doing knowledge transfer and building out this wiki to be useful to all team members.  If you think there is something that could be added or revised, please bring it up at the Community of Practice meeting or add it to the following issue.
 
 ### Here, you can find information about our
