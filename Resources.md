@@ -3,8 +3,9 @@
 [HfLA Guides Tracker](https://github.com/hackforla/product-management/issues/128) <br>
 
 ## Deeper Knowledge
+[Guide: How to Format Guide Wiki]()
 
-### Git
+## Git
 [Git Magic](http://www-cs-students.stanford.edu/~blynn/gitmagic/) - Explains Git concepts in an easy-to-understand way. <br>
 [Learn Git Branching](http://learngitbranching.js.org/) - Test your Git branching knowledge!
 
