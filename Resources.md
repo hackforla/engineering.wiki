@@ -3,7 +3,7 @@
 [HfLA Guides Tracker](https://github.com/hackforla/product-management/issues/128) <br>
 
 ## Deeper Knowledge
-[Guide: How to Format Guide Wiki]()
+[Guide: How to Format Guide Wiki](https://github.com/hackforla/engineering/wiki/Guide:-How-to-Format-Guide)
 
 ## Git
 [Git Magic](http://www-cs-students.stanford.edu/~blynn/gitmagic/) - Explains Git concepts in an easy-to-understand way. <br>
