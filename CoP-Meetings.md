@@ -12,8 +12,8 @@ The Engineering Community of Practice (CoP) meets every Thursday at 6:00pm PT ex
 **2024 March** <br>
 7 March - PLANNING WEEK, NO MEETING <br>
 14 March - Career Night | Github Profiles & Portfolios Review<br>
-21 March - Mentor Night
-28 March - Speaker | [TBD]() <br>
+21 March - Mentor Night <br>
+28 March - Speaker | [Elsy Pinzon](https://www.linkedin.com/in/elsy-pinzon/)
 
 ---
 
