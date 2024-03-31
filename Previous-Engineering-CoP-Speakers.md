@@ -1,3 +1,17 @@
+## 28 March 2024
+### Elsy Pinzon
+**Android Engineer at Microsoft**
+
+:speech_balloon: Topic: Fireside chat about starting a career in Big Tech when you don’t come from a USA School.
+
+**[Find recording of talk here.](https://drive.google.com/file/d/1Thr8AfOUHPTWU2ETDlzTwUpkU9yCSNjg/view)**
+
+<img src="https://github.com/hackforla/engineering/assets/93434462/05d295df-61cb-495d-b3bf-4a11ff7a7e02" width="300px" />
+
+Elsy shared her experiences with Zeke about getting into Big Tech in a fireside chat. Elsy compared interview preparation and work experiences in both small and large companies. They discussed the importance of persistence, learning from failures, making the right connections, and the challenges they faced with language barriers and cultural differences. Lastly, they emphasized the value of following one's curiosity, raising potential problems up the leadership chain, and the value of seeking help from more experienced colleagues.
+
+Find Elsy on [LinkedIn](https://www.linkedin.com/in/elsy-pinzon/).
+
 ## 22 February 2024
 ### Carter Baxter
 **Tech Director (and sometimes hacker)**
