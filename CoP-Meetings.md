@@ -6,7 +6,7 @@ The Engineering Community of Practice (CoP) meets every Thursday at 6:00pm PT ex
 4 April - PLANNING WEEK, NO MEETING <br>
 11 April - Mentor Night <br>
 18 April - Mentor Night <br>
-25 April - Mentor Night
+25 April - Career Night
 
 **2024 May** <br>
 2 May - PLANNING WEEK, NO MEETING <br>
