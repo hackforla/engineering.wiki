@@ -2,15 +2,18 @@ The Engineering Community of Practice (CoP) meets every Thursday at 6:00pm PT ex
 
 ## Schedule
 
-**2024 July** <br>
-Hack for LA on break for the month July
+**2024 September** <br>
+5 September - PLANNING WEEK, NO MEETING <br>
+12 September - Career Night <br>
+19 September - Mentor Night <br>
+26 September - Mentor Night 
 
-**2024 August** <br>
-1 August - PLANNING WEEK, NO MEETING <br>
-8 August - Career Night <br>
-15 August - Mentor Night <br>
-22 August - Mentor Night <br>
-29 August - Mentor Night
+**2024 October** <br>
+3 October - PLANNING WEEK, NO MEETING <br>
+10 October - Career Night <br>
+17 October - Mentor Night <br>
+24 October - Mentor Night <br>
+31 October - Mentor Night
 
 ---
 
