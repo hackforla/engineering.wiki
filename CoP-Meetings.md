@@ -5,7 +5,7 @@ The Engineering Community of Practice (CoP) meets every Thursday at 6:00pm PT ex
 **2024 November** <br>
 7 November - PLANNING WEEK, NO MEETING <br>
 14 November - Career Night <br>
-21 November - Mentor Night <br>
+21 November - Networking Night <br>
 28 November - NO MEETING. Happy Thanksgiving! 
 
 **2024 December** <br>
