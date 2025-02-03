@@ -2,15 +2,18 @@ The Engineering Community of Practice (CoP) meets every Thursday at 6:00pm PT ex
 
 ## Schedule
 
-**2024 December** <br>
-NO MEETING. On break, see you all in January!
+**2025 February** <br>
+6 February - PLANNING WEEK, NO MEETING <br>
+13 February - Career Night <br>
+20 February - Mentor Night <br>
+27 February - Mentor Night <be>
 
-**2025 January** <br>
-2 January - PLANNING WEEK, NO MEETING <br>
-9 January - Career Night <br>
-16 January - Mentor Night <br>
-23 January - Mentor Night <br>
-30 January - Mentor Night 
+
+**2025 March** <br>
+6 March - PLANNING WEEK, NO MEETING <br>
+13 March - Career Night <br>
+20 March - Mentor Night <br>
+27 March - Mentor Night <br>
 
 ---
 
