@@ -1,6 +1,8 @@
 ## Hack for LA Reference
 - [Software development lifecycle](https://drive.google.com/file/d/1uZ5QG0N4--nQ-jMy1BfKuZSe7Wumhtb3/view)
-- [HfLA Guides Tracker](https://github.com/orgs/hackforla/projects/40) 
+- Hack for LA Guides (Published and in progress)
+   - [HfLA Guides Tracker - All Guides](https://github.com/orgs/hackforla/projects/40) 
+   - [HfLA Guides Tracker - Engineering Guides]https://github.com/orgs/hackforla/projects/40/views/13
 
 ## Deeper Knowledge
 - [Guide: How to Format Guide Wiki](https://github.com/hackforla/engineering/wiki/Guide:-How-to-Format-Guide)
