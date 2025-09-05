@@ -16,6 +16,9 @@
 ## Career Development 
 - [Career development roadmaps](https://roadmap.sh/roadmaps)
 
-## Helpful Links
+## Chrome extensions you will need
+- Full Page Screen Capture Chrome Extension](https://chrome.google.com/webstore/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl?hl=en) capture a screenshot of your current page in entirety and reliably.
+
+## Administrative team
 - If you need Admin help, reach out in slack to the #admin channel and look at any pinned posts in that channel (they likely have your answers)
 - If you need to talk to Bonnie specifically, use the [Reach Bonnie form](https://docs.google.com/forms/d/e/1FAIpQLSedtewZ75lHmwAcCOnpL9AJZIF6d-Gv84i8tl_yF4lzHGQj5g/viewform) 
