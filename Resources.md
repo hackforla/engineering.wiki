@@ -17,7 +17,8 @@
 - [Career development roadmaps](https://roadmap.sh/roadmaps)
 
 ## Chrome extensions you will need
-- Full Page Screen Capture Chrome Extension](https://chrome.google.com/webstore/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl?hl=en) capture a screenshot of your current page in entirety and reliably.
+- [Full Page Screen Capture Chrome Extension](https://chrome.google.com/webstore/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl?hl=en) capture a screenshot of your current page in entirety and reliably.
+- [Color Picker Chrome Extension](https://chrome.google.com/webstore/detail/eye-dropper/hmdcmlfkchdmnmnmheododdhjedfccka/related) get any color from any webpage (engineers might not need this because they can look at the code... but sometimes the color is buried, this is a quick way to get it).
 
 ## Administrative team
 - If you need Admin help, reach out in slack to the #admin channel and look at any pinned posts in that channel (they likely have your answers)
