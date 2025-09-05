@@ -4,7 +4,7 @@
    - (Published and in progress)
       - [HfLA Guides Tracker - All Guides](https://github.com/orgs/hackforla/projects/40) 
       - [HfLA Guides Tracker - Engineering Guides](https://github.com/orgs/hackforla/projects/40/views/13)
-- [Guide: How to Format Guide Wiki](https://github.com/hackforla/engineering/wiki/Guide:-How-to-Format-Guide)
+- [Guide Resources, including instructions for working on them](https://github.com/hackforla/guides/wiki/Guide-Resources)
 
 ## Deeper Knowledge
 
